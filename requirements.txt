@@ -1,0 +1,27 @@
+﻿
+# Core API Framework
+fastapi==0.115.4
+uvicorn==0.32.0
+python-multipart==0.0.12
+pydantic==2.9.2
+
+# Gradio Interface
+gradio==4.44.0
+
+# AI Vision (Qwen Vision Agent)
+openai==1.54.3
+Pillow==11.0.0
+pytesseract==0.3.13
+
+# Video Processing (Optional - for video CV analysis)
+opencv-python==4.10.0.84
+# whisper==1.1.10  # Uncomment if using video transcription
+
+# Web Scraping (for extracting LinkedIn, GitHub, Portfolio data)
+beautifulsoup4==4.12.3
+aiohttp==3.9.1
+lxml==5.1.0
+
+# Utilities
+requests==2.32.3
+python-dateutil==2.9.0.post0
